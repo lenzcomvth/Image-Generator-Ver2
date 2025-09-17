@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Studio",
+  "description": "An AI-powered image generation and editing studio using Gemini (Nano Banana). Upload your photos, describe your vision, and create stunning new visual variations.",
+  "requestFramePermissions": []
+}
